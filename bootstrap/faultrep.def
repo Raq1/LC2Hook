@@ -1,0 +1,4 @@
+LIBRARY faultrep
+EXPORTS
+    ReportFault = ReportFaultProxy
+    LC2HookModPackage

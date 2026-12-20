@@ -1,0 +1,40 @@
+# Build output (CMake)
+build/
+out/
+package/
+
+# Visual Studio / CMake user files
+.vs/
+*.user
+*.suo
+CMakeUserPresets.json
+CMakeSettings.json
+
+# Compiled files
+*.asi
+*.dll
+*.exe
+*.lib
+*.exp
+*.obj
+*.pdb
+*.ilk
+*.idb
+
+# Game files and run-time files: never commit these
+LC2.exe
+*.tiger
+*.drm
+LC2Hook.log
+LC2Hook.ini
+LC2Hook_trace.csv
+LC2HookCapture/
+*.dmp
+
+# Python
+__pycache__/
+*.pyc
+
+# Kept out of the public repository: development notes (local paths, test sessions) and the per-version diffs
+docs/
+changes/
