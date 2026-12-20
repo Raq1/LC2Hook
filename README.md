@@ -1,6 +1,6 @@
 # LC2Hook
 
-A mod menu for **Lara Croft and the Temple of Osiris** (PC, Steam). It loads into the game as an `.asi` and adds an in-game menu (**F8**), a camera behind your character, a free camera, Fly mode, character and costume switching, Tomb Raider Anniversary's ragdolls, a longer draw distance and tools for modding and research. It is the Temple of Osiris counterpart of [ROTTRFramework](https://github.com/Raq1/ROTTRFramework) for Rise of the Tomb Raider, and its menu is laid out the same way.
+A mod menu for **Lara Croft and the Temple of Osiris** (PC, Steam).
 
 Current version: **1.0.0**
 
@@ -122,10 +122,6 @@ LC2Hook targets the current Steam build of `LC2.exe` (1.1.240.4). Before it patc
 
 - **Raq**: LC2Hook
 - **Claude** (Anthropic's AI): contributor, writing and researching much of LC2Hook's code
-
-## Support
-
-If you'd like to support the work, you can donate on Ko-fi: [ko-fi.com/raq](https://ko-fi.com/raq)
 
 ## License
 
